@@ -63,6 +63,8 @@ export default function Integrations() {
                   <img
                     src={integration.logo}
                     alt={integration.name}
+                    width={32}
+                    height={32}
                     className="h-[24px] md:h-[32px] w-auto object-contain"
                     referrerPolicy="no-referrer"
                   />

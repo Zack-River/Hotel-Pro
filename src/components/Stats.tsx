@@ -70,7 +70,7 @@ export default function Stats() {
                   ) : (
                     "0"
                   )}
-                  <span className="text-gold-primary">{stat.suffix}</span>
+                  <span className="text-gold-muted">{stat.suffix}</span>
                 </div>
                 
                 {/* Gold Line */}

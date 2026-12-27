@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { motion, AnimatePresence } from "motion/react";
+import { AnimatePresence } from "motion/react";
+import * as motion from "motion/react-m";
 import { Plus, Minus } from "lucide-react";
 
 const faqs = [

@@ -117,9 +117,9 @@ export default function Testimonials() {
 
                   <div className="relative inline-block">
                     <div className="h-[1px] w-12 bg-gold-primary/50 mx-auto mb-4"></div>
-                    <h4 className="font-bold text-white text-lg font-sans mb-1">
+                    <h3 className="font-bold text-white text-lg font-sans mb-1">
                       {testimonial.name}
-                    </h4>
+                    </h3>
                     <p className="text-sm text-gold-light font-sans">
                       {testimonial.role}، {testimonial.hotel}{" "}
                       <span className="opacity-80 ml-1">{testimonial.country}</span>

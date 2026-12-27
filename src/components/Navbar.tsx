@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
-import { motion, AnimatePresence } from "motion/react";
+import { AnimatePresence } from "motion/react";
+import * as motion from "motion/react-m";
 import { Hotel, Menu, X, Globe } from "lucide-react";
 import { Link } from "react-scroll";
 
@@ -50,6 +51,7 @@ export default function Navbar() {
               <Link
                 key={link.name}
                 to={link.to}
+                href={`#${link.to}`}
                 smooth={true}
                 duration={700}
                 className="relative text-white/90 hover:text-gold-light cursor-pointer transition-colors font-medium group py-2"
@@ -80,6 +82,8 @@ export default function Navbar() {
           <div className="md:hidden flex items-center">
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+              aria-label="القائمة"
+              aria-expanded={isMobileMenuOpen}
               className="text-white p-2 hover:text-gold-primary transition-colors"
             >
               {isMobileMenuOpen ? (
@@ -123,6 +127,7 @@ export default function Navbar() {
                 </div>
                 <button
                   onClick={() => setIsMobileMenuOpen(false)}
+                  aria-label="إغلاق القائمة"
                   className="text-white/70 hover:text-white p-2"
                 >
                   <X className="w-6 h-6" />
@@ -134,6 +139,7 @@ export default function Navbar() {
                   <Link
                     key={link.name}
                     to={link.to}
+                href={`#${link.to}`}
                     smooth={true}
                     duration={500}
                     onClick={() => setIsMobileMenuOpen(false)}

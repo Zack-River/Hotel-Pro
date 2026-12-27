@@ -1,4 +1,4 @@
-import { motion } from "motion/react";
+import * as motion from "motion/react-m";
 import { Play, Star, ChevronDown } from "lucide-react";
 
 export default function Hero() {
@@ -8,8 +8,10 @@ export default function Hero() {
       <div className="absolute inset-0 z-0">
         {/* Layer 1: Image */}
         <img
-          src="https://images.unsplash.com/photo-1542314831-c6a4d14d8373?auto=format&fit=crop&q=80&w=1920"
-          alt="Luxury Hotel"
+          src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=50&w=1920"
+          srcSet="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=50&w=640 640w, https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=50&w=1024 1024w, https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=50&w=1920 1920w"
+          sizes="100vw"
+          alt=""
           className="w-full h-full object-cover opacity-30"
           referrerPolicy="no-referrer"
         />
@@ -35,15 +37,15 @@ export default function Hero() {
 
             <h1 className="text-[40px] md:text-[56px] lg:text-[72px] font-display font-bold leading-[1.1] mb-6">
               <motion.div
-                initial={{ clipPath: "inset(0 100% 0 0)" }}
-                animate={{ clipPath: "inset(0 0% 0 0)" }}
+                initial={{ x: 24 }}
+                animate={{ x: 0 }}
                 transition={{ duration: 1, delay: 0.2, ease: [0.23, 1, 0.32, 1] }}
               >
                 أدر فندقك بـ <span className="text-gold-primary italic">ذكاء</span>،
               </motion.div>
               <motion.div
-                initial={{ clipPath: "inset(0 100% 0 0)" }}
-                animate={{ clipPath: "inset(0 0% 0 0)" }}
+                initial={{ x: 24 }}
+                animate={{ x: 0 }}
                 transition={{ duration: 1, delay: 0.4, ease: [0.23, 1, 0.32, 1] }}
               >
                 وقدّم تجربة لا تُنسى
@@ -51,8 +53,8 @@ export default function Hero() {
             </h1>
             
             <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
+              initial={{ y: 12 }}
+              animate={{ y: 0 }}
               transition={{ duration: 0.8, delay: 0.6 }}
               className="text-base md:text-lg text-white/80 mb-10 max-w-xl leading-relaxed font-sans"
             >
@@ -61,8 +63,8 @@ export default function Hero() {
             </motion.p>
 
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
+              initial={{ y: 12 }}
+              animate={{ y: 0 }}
               transition={{ duration: 0.8, delay: 0.8 }}
               className="flex flex-col sm:flex-row gap-4 mb-12"
             >

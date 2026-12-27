@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { motion, AnimatePresence } from "motion/react";
+import { AnimatePresence } from "motion/react";
+import * as motion from "motion/react-m";
 import {
   LineChart,
   Line,
@@ -104,7 +105,7 @@ export default function DashboardPreview() {
                 <div className="w-3 h-3 rounded-full bg-yellow-500/80"></div>
                 <div className="w-3 h-3 rounded-full bg-green-500/80"></div>
               </div>
-              <div className="mx-auto bg-white/5 rounded-md px-4 py-1 text-xs text-white/40 flex items-center gap-2 font-mono">
+              <div className="mx-auto bg-white/5 rounded-md px-4 py-1 text-xs text-white/70 flex items-center gap-2 font-mono">
                 <span className="w-3 h-3 rounded-sm bg-white/20"></span>
                 hotelpro.app/dashboard
               </div>

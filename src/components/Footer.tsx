@@ -62,24 +62,28 @@ export default function Footer() {
             <div className="flex items-center gap-4">
               <a
                 href="#"
+                aria-label="تويتر"
                 className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-gold-primary hover:text-primary-deep hover:border-gold-primary transition-all duration-300"
               >
                 <Twitter className="w-4 h-4" />
               </a>
               <a
                 href="#"
+                aria-label="فيسبوك"
                 className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-gold-primary hover:text-primary-deep hover:border-gold-primary transition-all duration-300"
               >
                 <Facebook className="w-4 h-4" />
               </a>
               <a
                 href="#"
+                aria-label="إنستغرام"
                 className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-gold-primary hover:text-primary-deep hover:border-gold-primary transition-all duration-300"
               >
                 <Instagram className="w-4 h-4" />
               </a>
               <a
                 href="#"
+                aria-label="لينكدإن"
                 className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-gold-primary hover:text-primary-deep hover:border-gold-primary transition-all duration-300"
               >
                 <Linkedin className="w-4 h-4" />
@@ -89,7 +93,7 @@ export default function Footer() {
 
           {/* Links Columns */}
           <div className="lg:col-span-2 lg:col-start-6">
-            <h4 className="text-white font-bold mb-6 font-serif text-lg tracking-wide">المنتج</h4>
+            <h3 className="text-white font-bold mb-6 font-serif text-lg tracking-wide">المنتج</h3>
             <ul className="space-y-4 text-[15px] font-sans">
               <li>
                 <a href="#" className="hover:text-gold-primary transition-colors flex items-center gap-2 group">
@@ -119,7 +123,7 @@ export default function Footer() {
           </div>
 
           <div className="lg:col-span-2">
-            <h4 className="text-white font-bold mb-6 font-serif text-lg tracking-wide">الشركة</h4>
+            <h3 className="text-white font-bold mb-6 font-serif text-lg tracking-wide">الشركة</h3>
             <ul className="space-y-4 text-[15px] font-sans">
               <li>
                 <a href="#" className="hover:text-gold-primary transition-colors flex items-center gap-2 group">
@@ -149,7 +153,7 @@ export default function Footer() {
           </div>
 
           <div className="lg:col-span-2">
-            <h4 className="text-white font-bold mb-6 font-serif text-lg tracking-wide">الدعم</h4>
+            <h3 className="text-white font-bold mb-6 font-serif text-lg tracking-wide">الدعم</h3>
             <ul className="space-y-4 text-[15px] font-sans">
               <li>
                 <a href="#" className="hover:text-gold-primary transition-colors flex items-center gap-2 group">
